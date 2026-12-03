@@ -5,6 +5,7 @@
 ### 笔记
 
 [关于 AI 的一些思考](./note/about-ai.md)
+
 [解析 Electron 在 MacOS 上的崩溃](./electron/mac_crash.md)
 
 ### 翻译
